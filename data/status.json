@@ -1,0 +1,73 @@
+{
+  "checkedAt": "2026-11-30T10:40:26+09:00",
+  "targets": [
+    {
+      "id": "dune3-megabox-mokdong-dolby",
+      "label": "듄: 파트 3 / 메가박스 목동 Dolby",
+      "source": "megabox",
+      "cinema": "메가박스 목동",
+      "movieKeyword": "듄: 파트 3",
+      "screenKeyword": "DOLBY",
+      "bookingUrl": "https://www.megabox.co.kr/booking",
+      "enabled": true,
+      "note": null,
+      "state": "open",
+      "showings": [
+        {
+          "source": "megabox",
+          "cinema": "메가박스 목동",
+          "movie": "듄: 파트 3",
+          "screen": "DOLBY VISION+ATMOS",
+          "screen_type": "DOLBY VISION+ATMOS",
+          "date": "2026-12-16",
+          "start": "07:00",
+          "remaining": 0,
+          "total": 318,
+          "bookable": true,
+          "key": "megabox|메가박스 목동|2026-12-16|DOLBY VISION+ATMOS|07:00|듄: 파트 3"
+        }
+      ],
+      "otherScreens": 0
+    },
+    {
+      "id": "doomsday-lotte-gwangmyeong-superplex",
+      "label": "어벤져스: 둠스데이 / 롯데시네마 광명아울렛 수퍼플렉스",
+      "source": "lotte",
+      "cinema": "롯데시네마 광명아울렛",
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "수퍼플렉스",
+      "bookingUrl": "https://www.lottecinema.co.kr/NLCHS/Ticketing",
+      "enabled": true,
+      "note": null,
+      "state": "waiting",
+      "showings": [],
+      "otherScreens": 0
+    },
+    {
+      "id": "doomsday-lotte-worldtower-superplex",
+      "label": "어벤져스: 둠스데이 / 롯데시네마 월드타워 수퍼플렉스",
+      "source": "lotte",
+      "cinema": "롯데시네마 월드타워",
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "수퍼플렉스",
+      "bookingUrl": "https://www.lottecinema.co.kr/NLCHS/Ticketing",
+      "enabled": true,
+      "note": null,
+      "state": "waiting",
+      "showings": [],
+      "otherScreens": 0
+    },
+    {
+      "id": "doomsday-cgv-yongsan-imax",
+      "label": "어벤져스: 둠스데이 / CGV 용산아이파크몰 IMAX",
+      "source": "cgv",
+      "cinema": "CGV 용산아이파크몰",
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "IMAX",
+      "bookingUrl": "https://www.cgv.co.kr/",
+      "enabled": false,
+      "note": "CGV는 자동 접속을 막고 있어 크롤링하지 않습니다. CGV 앱의 예매 오픈 알림이나 영화 커뮤니티 소식으로 확인하세요.",
+      "state": "disabled"
+    }
+  ]
+}

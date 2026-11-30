@@ -1,0 +1,13 @@
+{
+  "seen": {
+    "dune3-megabox-mokdong-dolby": [
+      "megabox|메가박스 목동|2026-12-16|DOLBY VISION+ATMOS|07:00|듄: 파트 3"
+    ],
+    "doomsday-lotte-gwangmyeong-superplex": [],
+    "doomsday-lotte-worldtower-superplex": []
+  },
+  "signals": {
+    "dune3-megabox-mokdong-dolby": true
+  },
+  "errors": {}
+}

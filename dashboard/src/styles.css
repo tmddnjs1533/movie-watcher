@@ -1,0 +1,358 @@
+:root {
+  --bg: #f6f5f2;
+  --surface: #ffffff;
+  --text: #1b1b1f;
+  --muted: #6b6b73;
+  --line: #e4e2dc;
+  --accent: #1f6f5c;
+  --accent-soft: #e2f1ec;
+  --warn: #9a5b00;
+  --warn-soft: #fbf0dc;
+  --danger: #b3261e;
+  --danger-soft: #fbe5e3;
+  --new: #2f55d4;
+  --new-soft: #e6ecfc;
+  --megabox: #503396;
+  --lotte: #d4151d;
+  --cgv: #e71a0f;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141416;
+    --surface: #1e1e22;
+    --text: #ececef;
+    --muted: #9b9ba5;
+    --line: #2e2e34;
+    --accent: #5cc4a6;
+    --accent-soft: #17332b;
+    --warn: #f0b45a;
+    --warn-soft: #3a2c14;
+    --danger: #f28b82;
+    --danger-soft: #3b1f1d;
+    --new: #8aa6ff;
+    --new-soft: #1d2645;
+    --megabox: #a48ae6;
+    --lotte: #ff7b80;
+    --cgv: #ff7b73;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo",
+    "Noto Sans KR", "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.page {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 24px);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.checked {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.checked.is-stale {
+  color: var(--warn);
+}
+
+.refresh {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.refresh:disabled {
+  opacity: 0.6;
+}
+
+.spin {
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.notice {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.notice.is-error {
+  background: var(--danger-soft);
+  border-color: transparent;
+  color: var(--danger);
+}
+
+.notice.is-warn {
+  background: var(--warn-soft);
+  border-color: transparent;
+  color: var(--warn);
+}
+
+.notice.is-new {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--new-soft);
+  border-color: transparent;
+  color: var(--new);
+  font-weight: 600;
+}
+
+.notice.is-new button {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--new);
+  color: var(--surface);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.card.state-open {
+  border-color: var(--accent);
+}
+
+.card.state-disabled {
+  opacity: 0.6;
+}
+
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-title {
+  min-width: 0;
+}
+
+.chain {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.chain-megabox {
+  color: var(--megabox);
+}
+.chain-lotte {
+  color: var(--lotte);
+}
+.chain-cgv {
+  color: var(--cgv);
+}
+
+h2 {
+  font-size: 18px;
+  margin: 2px 0 2px;
+  letter-spacing: -0.01em;
+}
+
+.where {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.badge {
+  flex: none;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--muted);
+}
+
+.badge-open {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.badge-soldout {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.card.is-soldout {
+  border-color: var(--line);
+}
+
+.card.is-soldout .book {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.badge-error {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.summary {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.summary.is-error {
+  color: var(--danger);
+  word-break: break-all;
+}
+
+.summary .hint {
+  color: var(--warn);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.day {
+  margin-top: 12px;
+}
+
+h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.slots {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 6px;
+}
+
+.slot {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+}
+
+.slot .time {
+  font-size: 16px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.slot .seats {
+  font-size: 12px;
+  white-space: nowrap;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.slot.is-sold {
+  background: var(--bg);
+}
+
+.slot.is-sold .time {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.slot.is-sold .seats {
+  color: var(--muted);
+}
+
+.slot.is-new {
+  outline: 2px solid var(--new);
+}
+
+.slot .new {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--new);
+}
+
+.book {
+  display: block;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.state-open .book {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--surface);
+}
+
+.foot {
+  margin-top: 20px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}

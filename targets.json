@@ -1,0 +1,59 @@
+{
+  "dates": [
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "targets": [
+    {
+      "id": "dune3-megabox-mokdong-dolby",
+      "label": "듄: 파트 3 / 메가박스 목동 Dolby",
+      "source": "megabox",
+      "cinema": {
+        "brchNo": "1581",
+        "name": "메가박스 목동"
+      },
+      "movieKeyword": "듄: 파트 3",
+      "screenKeyword": "DOLBY",
+      "enabled": true
+    },
+    {
+      "id": "doomsday-lotte-gwangmyeong-superplex",
+      "label": "어벤져스: 둠스데이 / 롯데시네마 광명아울렛 수퍼플렉스",
+      "source": "lotte",
+      "cinema": {
+        "cinemaId": "1|0002|3025",
+        "name": "롯데시네마 광명아울렛"
+      },
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "수퍼플렉스",
+      "enabled": true
+    },
+    {
+      "id": "doomsday-lotte-worldtower-superplex",
+      "label": "어벤져스: 둠스데이 / 롯데시네마 월드타워 수퍼플렉스",
+      "source": "lotte",
+      "cinema": {
+        "cinemaId": "1|0001|1016",
+        "name": "롯데시네마 월드타워"
+      },
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "수퍼플렉스",
+      "enabled": true
+    },
+    {
+      "id": "doomsday-cgv-yongsan-imax",
+      "label": "어벤져스: 둠스데이 / CGV 용산아이파크몰 IMAX",
+      "source": "cgv",
+      "cinema": {
+        "name": "CGV 용산아이파크몰"
+      },
+      "movieKeyword": "둠스데이",
+      "screenKeyword": "IMAX",
+      "enabled": false,
+      "note": "CGV는 자동 접속을 막고 있어 크롤링하지 않습니다. CGV 앱의 예매 오픈 알림이나 영화 커뮤니티 소식으로 확인하세요."
+    }
+  ]
+}

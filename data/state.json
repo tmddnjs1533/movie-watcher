@@ -9,5 +9,8 @@
   "signals": {
     "dune3-megabox-mokdong-dolby": true
   },
-  "errors": {}
+  "errors": {
+    "doomsday-lotte-gwangmyeong-superplex": 1,
+    "doomsday-lotte-worldtower-superplex": 1
+  }
 }

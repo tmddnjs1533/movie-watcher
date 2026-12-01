@@ -18,6 +18,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import notify
+from .http import SiteBusy
 from .models import Showing, matches
 from .sources import lotte, megabox
 
@@ -77,6 +78,7 @@ def run() -> int:
     first_run = not state["seen"]
     now = datetime.now(KST).isoformat(timespec="seconds")
     status = {"checkedAt": now, "targets": []}
+    busy_notified: set[str] = set()
 
     for target in config["targets"]:
         tid = target["id"]
@@ -101,10 +103,23 @@ def run() -> int:
         except Exception as e:
             count = state["errors"].get(tid, 0) + 1
             state["errors"][tid] = count
-            entry.update(state="error", error=str(e), errorCount=count)
+            busy = isinstance(e, SiteBusy)
+            entry.update(state="error", error=str(e), errorCount=count, busy=busy)
             print(f"[error] {tid}: {e}", file=sys.stderr)
             if count == ERROR_NOTIFY_AFTER:
-                notify.send(f"확인 실패: {target['label']}", f"{count}회 연속 실패\n{e}", "low")
+                if busy:
+                    # 같은 영화관의 여러 지점이 동시에 혼잡이면 알림은 한 번만 보낸다
+                    if target["source"] not in busy_notified:
+                        busy_notified.add(target["source"])
+                        notify.send(
+                            f"[혼잡] {target['cinema']['name']} 서버 접속자 폭주",
+                            f"{count}회 연속(약 {count * 5}분) 혼잡 페이지만 응답합니다.\n"
+                            "예매가 막 열렸을 수 있으니 앱에서 직접 확인해 보세요.",
+                            "default",
+                            BOOKING_URL[target["source"]],
+                        )
+                else:
+                    notify.send(f"확인 실패: {target['label']}", f"{count}회 연속 실패\n{e}", "low")
             continue
 
         state["errors"].pop(tid, None)

@@ -33,6 +33,8 @@ export interface Target {
   otherScreens?: number;
   error?: string;
   errorCount?: number;
+  /** 영화관 서버가 혼잡 안내 페이지를 돌려준 경우 */
+  busy?: boolean;
 }
 
 export interface Status {

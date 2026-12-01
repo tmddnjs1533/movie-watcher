@@ -131,7 +131,7 @@ function TargetCard({ target: t, newKeys }: { target: Target; newKeys: Set<strin
           </p>
         </div>
         <span className={`badge ${soldOut ? "badge-soldout" : `badge-${t.state}`}`}>
-          {soldOut ? "전 회차 매진" : STATE_LABEL[t.state]}
+          {soldOut ? "전 회차 매진" : t.busy ? "서버 혼잡" : STATE_LABEL[t.state]}
         </span>
       </div>
 
@@ -167,7 +167,9 @@ function TargetCard({ target: t, newKeys }: { target: Target; newKeys: Set<strin
 
       {t.state === "error" && (
         <p className="summary is-error">
-          {t.errorCount}회 연속 실패: {t.error}
+          {t.busy
+            ? `${SOURCE_NAME[t.source]} 서버가 혼잡해서 확인하지 못했습니다 (${t.errorCount}회 연속). 접속자가 몰린 것이라 예매가 막 열렸을 수도 있습니다.`
+            : `${t.errorCount}회 연속 실패: ${t.error}`}
         </p>
       )}
 

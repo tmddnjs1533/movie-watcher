@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T10:40:25+09:00",
+  "checkedAt": "2026-12-01T10:45:28+09:00",
   "targets": [
     {
       "id": "dune3-megabox-mokdong-dolby",
@@ -39,9 +39,9 @@
       "bookingUrl": "https://www.lottecinema.co.kr/NLCHS/Ticketing",
       "enabled": true,
       "note": null,
-      "state": "error",
-      "error": "Expecting value: line 2 column 9 (char 9)",
-      "errorCount": 1
+      "state": "waiting",
+      "showings": [],
+      "otherScreens": 0
     },
     {
       "id": "doomsday-lotte-worldtower-superplex",
@@ -53,9 +53,9 @@
       "bookingUrl": "https://www.lottecinema.co.kr/NLCHS/Ticketing",
       "enabled": true,
       "note": null,
-      "state": "error",
-      "error": "Expecting value: line 2 column 9 (char 9)",
-      "errorCount": 1
+      "state": "waiting",
+      "showings": [],
+      "otherScreens": 0
     },
     {
       "id": "doomsday-cgv-yongsan-imax",

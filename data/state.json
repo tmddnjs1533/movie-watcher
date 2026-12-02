@@ -9,5 +9,7 @@
   "signals": {
     "dune3-megabox-mokdong-dolby": true
   },
-  "errors": {}
+  "errors": {
+    "dune3-megabox-mokdong-dolby": 1
+  }
 }

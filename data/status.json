@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T11:20:24+09:00",
+  "checkedAt": "2026-12-02T11:25:21+09:00",
   "targets": [
     {
       "id": "dune3-megabox-mokdong-dolby",
@@ -11,23 +11,10 @@
       "bookingUrl": "https://www.megabox.co.kr/booking",
       "enabled": true,
       "note": null,
-      "state": "open",
-      "showings": [
-        {
-          "source": "megabox",
-          "cinema": "메가박스 목동",
-          "movie": "듄: 파트 3",
-          "screen": "DOLBY VISION+ATMOS",
-          "screen_type": "DOLBY VISION+ATMOS",
-          "date": "2026-12-16",
-          "start": "07:00",
-          "remaining": 1,
-          "total": 318,
-          "bookable": true,
-          "key": "megabox|메가박스 목동|2026-12-16|DOLBY VISION+ATMOS|07:00|듄: 파트 3"
-        }
-      ],
-      "otherScreens": 0
+      "state": "error",
+      "error": "요청 실패: https://www.megabox.co.kr/on/oh/ohc/Brch/schedulePage.do (<urlopen error timed out>)",
+      "errorCount": 1,
+      "busy": false
     },
     {
       "id": "doomsday-lotte-gwangmyeong-superplex",

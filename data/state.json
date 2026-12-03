@@ -3,7 +3,16 @@
     "dune3-megabox-mokdong-dolby": [
       "megabox|메가박스 목동|2026-12-16|DOLBY VISION+ATMOS|07:00|듄: 파트 3"
     ],
-    "doomsday-lotte-gwangmyeong-superplex": [],
+    "doomsday-lotte-gwangmyeong-superplex": [
+      "lotte|롯데시네마 광명아울렛|2026-12-16|1관|11:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-16|1관|14:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-16|1관|17:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-16|1관|20:15|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-17|1관|11:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-17|1관|14:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-17|1관|17:10|(인피니티비전)어벤져스: 둠스데이",
+      "lotte|롯데시네마 광명아울렛|2026-12-17|1관|20:15|(인피니티비전)어벤져스: 둠스데이"
+    ],
     "doomsday-lotte-worldtower-superplex": [
       "lotte|롯데시네마 월드타워|2026-12-16|21관|08:00|(인피니티비전)어벤져스: 둠스데이",
       "lotte|롯데시네마 월드타워|2026-12-16|21관|11:10|(인피니티비전)어벤져스: 둠스데이",
@@ -37,9 +46,10 @@
   },
   "signals": {
     "dune3-megabox-mokdong-dolby": true,
-    "doomsday-lotte-worldtower-superplex": true
+    "doomsday-lotte-worldtower-superplex": true,
+    "doomsday-lotte-gwangmyeong-superplex": true
   },
   "errors": {
-    "dune3-megabox-mokdong-dolby": 20
+    "dune3-megabox-mokdong-dolby": 21
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T05:10:28+09:00",
+  "checkedAt": "2026-12-04T05:15:28+09:00",
   "targets": [
     {
       "id": "dune3-megabox-mokdong-dolby",
@@ -114,7 +114,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "17:10",
-          "remaining": 305,
+          "remaining": 304,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-16|1관|17:10|(인피니티비전)어벤져스: 둠스데이"
@@ -428,7 +428,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "23:50",
-          "remaining": 28,
+          "remaining": 30,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-16|21관|23:50|(인피니티비전)어벤져스: 둠스데이"

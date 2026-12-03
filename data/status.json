@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T23:10:29+09:00",
+  "checkedAt": "2026-12-03T23:15:29+09:00",
   "targets": [
     {
       "id": "dune3-megabox-mokdong-dolby",
@@ -60,7 +60,7 @@
           "screen_type": "DOLBY VISION+ATMOS",
           "date": "2026-12-19",
           "start": "16:00",
-          "remaining": 280,
+          "remaining": 277,
           "total": 318,
           "bookable": true,
           "key": "megabox|메가박스 목동|2026-12-19|DOLBY VISION+ATMOS|16:00|듄: 파트 3"
@@ -88,7 +88,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "11:10",
-          "remaining": 268,
+          "remaining": 264,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-16|1관|11:10|(인피니티비전)어벤져스: 둠스데이"
@@ -101,7 +101,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "14:10",
-          "remaining": 302,
+          "remaining": 295,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-16|1관|14:10|(인피니티비전)어벤져스: 둠스데이"
@@ -127,7 +127,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "20:15",
-          "remaining": 281,
+          "remaining": 283,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-16|1관|20:15|(인피니티비전)어벤져스: 둠스데이"
@@ -231,7 +231,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-18",
           "start": "20:25",
-          "remaining": 372,
+          "remaining": 371,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-18|1관|20:25|(인피니티비전)어벤져스: 둠스데이"
@@ -257,7 +257,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-19",
           "start": "13:50",
-          "remaining": 334,
+          "remaining": 332,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-19|1관|13:50|(인피니티비전)어벤져스: 둠스데이"
@@ -270,7 +270,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-19",
           "start": "16:55",
-          "remaining": 361,
+          "remaining": 363,
           "total": 405,
           "bookable": true,
           "key": "lotte|롯데시네마 광명아울렛|2026-12-19|1관|16:55|(인피니티비전)어벤져스: 둠스데이"
@@ -415,9 +415,9 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-16",
           "start": "20:40",
-          "remaining": 1,
+          "remaining": 0,
           "total": 295,
-          "bookable": true,
+          "bookable": false,
           "key": "lotte|롯데시네마 월드타워|2026-12-16|21관|20:40|(인피니티비전)어벤져스: 둠스데이"
         },
         {
@@ -441,7 +441,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-17",
           "start": "08:10",
-          "remaining": 114,
+          "remaining": 109,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-17|21관|08:10|(인피니티비전)어벤져스: 둠스데이"
@@ -467,7 +467,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-17",
           "start": "14:30",
-          "remaining": 61,
+          "remaining": 60,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-17|21관|14:30|(인피니티비전)어벤져스: 둠스데이"
@@ -506,7 +506,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-17",
           "start": "24:00",
-          "remaining": 122,
+          "remaining": 125,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-17|21관|24:00|(인피니티비전)어벤져스: 둠스데이"
@@ -519,7 +519,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-18",
           "start": "08:50",
-          "remaining": 103,
+          "remaining": 100,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-18|21관|08:50|(인피니티비전)어벤져스: 둠스데이"
@@ -584,7 +584,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-18",
           "start": "24:40",
-          "remaining": 118,
+          "remaining": 115,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-18|21관|24:40|(인피니티비전)어벤져스: 둠스데이"
@@ -597,7 +597,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-19",
           "start": "08:40",
-          "remaining": 31,
+          "remaining": 35,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-19|21관|08:40|(인피니티비전)어벤져스: 둠스데이"
@@ -701,7 +701,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-20",
           "start": "16:00",
-          "remaining": 36,
+          "remaining": 37,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-20|21관|16:00|(인피니티비전)어벤져스: 둠스데이"
@@ -740,7 +740,7 @@
           "screen_type": "수퍼플렉스",
           "date": "2026-12-20",
           "start": "25:30",
-          "remaining": 200,
+          "remaining": 202,
           "total": 295,
           "bookable": true,
           "key": "lotte|롯데시네마 월드타워|2026-12-20|21관|25:30|(인피니티비전)어벤져스: 둠스데이"

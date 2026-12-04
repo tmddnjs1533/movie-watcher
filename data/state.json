@@ -66,5 +66,7 @@
     "doomsday-lotte-worldtower-superplex": true,
     "doomsday-lotte-gwangmyeong-superplex": true
   },
-  "errors": {}
+  "errors": {
+    "dune3-megabox-mokdong-dolby": 1
+  }
 }
